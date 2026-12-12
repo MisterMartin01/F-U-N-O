@@ -1,2 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<extensions><plugins><plugin name="FunO" version="0.3.0" minTarget="9.0" maxTarget="*"><title>FUN O.</title><desc>Virtual phonograph and playful vinyl DSP</desc><creator>Heritage Project</creator><url>https://raw.githubusercontent.com/YOUR_USERNAME/FunO/main/FunO-0.3.0.zip</url><sha>deeec619eb4cde079ee28c8fca4def64b71e518c</sha></plugin></plugins></extensions>
+<extensions>
+  <plugins>
+    <plugin name="FunO" version="0.3.0" minTarget="9.0" maxTarget="*">
+      <title>FUN O.</title>
+      <desc>Virtual phonograph and vinyl DSP</desc>
+      <creator>Heritage Project</creator>
+      <url>https://raw.githubusercontent.com/MisterMartin01/F-U-N-O/main/FunO-0.3.0.zip</url>
+      <sha>deeec619eb4cde079ee28c8fca4def64b71e518c</sha>
+    </plugin>
+  </plugins>
+</extensions>
