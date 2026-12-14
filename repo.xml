@@ -1,2 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<extensions><plugins><plugin name="FunO" version="0.4.1" minTarget="9.0" maxTarget="*"><title>FUN O.</title><desc>Virtual phonograph and FAL sound bank</desc><creator>Heritage Project</creator><url>https://raw.githubusercontent.com/MisterMartin01/F-U-N-O/main/FunO-0.4.1.zip</url><sha>887c60d48970ae7b68fb2a4acaa8fcdfb5acaa9a</sha></plugin></plugins></extensions>
+<extensions><plugins><plugin name="FunO" version="0.5.0" minTarget="9.0" maxTarget="*"><title>FUN O.</title><desc>Virtual phonograph and FAL sound bank</desc><creator>Heritage Project</creator><url>https://raw.githubusercontent.com/MisterMartin01/F-U-N-O/main/FunO-0.5.0.zip</url><sha>6a7aeb13817b1e5c460681a65897e27ad557fd06</sha></plugin></plugins></extensions>
