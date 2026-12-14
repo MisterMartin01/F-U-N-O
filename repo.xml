@@ -1,13 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<extensions>
-  <details><title lang="EN">Soundfield - FUN O.</title></details>
-  <plugins>
-    <plugin name="FunO" version="0.7.1" minTarget="9.0" maxTarget="*">
-      <title lang="EN">FUN O.</title>
-      <desc lang="EN">Virtual phonograph modular rack</desc>
-      <creator>Heritage Project</creator>
-      <url>https://raw.githubusercontent.com/MisterMartin01/F-U-N-O/main/FunO-0.7.1.zip</url>
-      <sha>149505b9caf44eebce4f4f9a7bd53ea438e2e5f3</sha>
-    </plugin>
-  </plugins>
-</extensions>
+<extensions><details><title lang="EN">Soundfield - FUN O.</title></details><plugins><plugin name="FunO" version="0.7.2" minTarget="9.0" maxTarget="*"><title lang="EN">FUN O.</title><desc lang="EN">Virtual phonograph and FAL sound bank</desc><creator>Heritage Project</creator><url>https://raw.githubusercontent.com/MisterMartin01/F-U-N-O/main/FunO-0.7.2-FAL.zip</url><sha>5b4ffbd22652ebe2d0f88878930017940934c205</sha></plugin></plugins></extensions>
